@@ -213,3 +213,8 @@ textarea { resize: vertical; }
   .balance-card { grid-column: auto; }
   .quick-actions { max-width: 420px; }
 }
+
+/* Prevent automatic form-focus zoom on touch devices (including iOS Safari). */
+@media (pointer: coarse) {
+  input, select, textarea { font-size: max(16px, 1em); }
+}
